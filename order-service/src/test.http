@@ -1,0 +1,17 @@
+### Post
+POST  http://localhost:8080/users
+Content-Type: application/json
+
+ {
+    "nom": "users1",
+    "email": "email1@studinfo.com"
+ }
+
+ ### GET
+ GET http://localhost:8080/users/email1@studinfo.com
+
+
+ ### get todos
+
+ GET 
+ 
